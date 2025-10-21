@@ -11,7 +11,7 @@ tasks:
 
   # Download DB
   - action: download_github
-    src: https://github.com/FeatherFramework/feather-recipe
+    src: https://github.com/Vishnuxxd/feather-recipe
     ref: main
     dest: ./temp/feather-recipe
 
